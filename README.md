@@ -5,6 +5,8 @@
 
 This repo contains every deliverable required by the course, with line-by-line implementation guides so you (or anyone re-using this) can re-run, modify, or submit each piece.
 
+> **New here?** Read **[PROJECT.md](PROJECT.md)** first — it explains *what* the project is about (a fictitious electronics-shop management system + 3 data-mining notebooks), *how* the data flows between the Excel workbook, the SQL database, and the Python notebooks, and *how* each deliverable is implemented (formulas, schema, algorithms).
+
 ---
 
 ## Repo layout
